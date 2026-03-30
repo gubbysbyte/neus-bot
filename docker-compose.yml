@@ -1,0 +1,12 @@
+services:
+  news-bot:
+    build: .
+    container_name: news-tech-delivery
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - news-data:/app/data
+
+volumes:
+  news-data:
